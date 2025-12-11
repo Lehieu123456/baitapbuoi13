@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bai tap Javascript</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 p-8">
+    <div class="max-w-4xl mx-auto">
+        <!-- header -->
+        <div class="bg-blue-500 text-white rounded-lg shadow-lg mb-8 p-6">
+            <h1 class="text-2xl mb-2">Bài tập Javascript buổi 13</h1>
+
+        </div>
+
+      <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+            <h2>Bài 1: quản lí tuyển sinh</h2>
+            <div class="bg-gray-100 p-4 rounded-lg">
+                <p>Nhập điểm chuẩn</p>
+                <input type="number" placeholder="Nhập điểm " id="diemchuan" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+                <p>Nhập khu vực </p>
+                <input type="text" placeholder="khu vực A, B hay C" id="khuvuc" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+                <p>Nhập đối tượng </p>
+                <input type="number" placeholder="Nhập đối tượng 1,2,3" id="doituong" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+                <p>Nhập điểm môn 1 </p>
+                <input type="number" placeholder="Nhập điểm" id="mon1" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+                <p>Nhập điểm môn 2</p>
+                <input type="number" placeholder="Nhập điểm" id="mon2" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+                <p>Nhập điểm môn 3</p>
+                <input type="number" placeholder="Nhập điểm" id="mon3" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+
+                <button id="buttondiem" class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-800">kết quả</button>
+
+                <p class="mt-4 bg-green-100 p-3" id="resultdiem"></p>
+            </div>
+        </div>
+
+    <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+            <h2>Bài 2: tính tiền điện</h2>
+            <div class="bg-gray-100 p-4 rounded-lg">
+                <p>Nhập tên khách hàng</p>
+                <input type="text" placeholder="Nhập tên" id="name" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+                <p>Nhập số điện</p>
+                <input type="number" placeholder="Nhập số điện của bạn (kW)" id="eletricnumber" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+
+                <button id="buttonele" class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-800">kiểm tra số tiền</button>
+
+                <p class="mt-4 bg-green-100 p-3" id="resultele"></p>
+            </div>
+        </div>
+
+      <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+            <h2>Bài 3: tính thuế thu nhập cá nhân </h2>
+            <div class="bg-gray-100 p-4 rounded-lg">
+                <p>Nhập họ tên khách hàng</p>
+                <input type="text" placeholder="Nhập họ tên" id="hoten" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+                <p>Nhập số tiền thu nhập của bạn 1 năm</p>
+                <input type="number" placeholder="Nhập số tiền thu nhập của bạn" id="thunhap" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+                <p>Nhập số người phụ thuộc</p>
+                <input type="number" placeholder="Nhập số người phụ thuộc" id="songuoi" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+
+                <button id="buttonthue" class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-800">kiểm tra số tiền</button>
+
+                <p class="mt-4 bg-green-100 p-3" id="resultthue"></p>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+            <h2>Bài 4: tính tiền cáp </h2>
+            <div class="bg-gray-100 p-4 rounded-lg">
+                <p>mã khách hàng </p>
+                <input type="text" placeholder="mã khách hàng" id="id" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+                <p>Loại khách hàng</p>
+                <select id="customerType" onchange="toggleConnections()" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+                <option value=""  >chọn loại khách hàng</option> 
+                <option value="resident">Nhà dân</option>
+                <option value="business">Doanh nghiệp</option>
+               </select>
+                <p>kênh cao cấp</p>
+                <input id="premium" type="text"  placeholder="mã khách hàng" class="w-full p-2 border border-gray-400 rounded-md mb-2">
+                <p>Số kết nối (chỉ doanh nghiệp)</p>
+                <input id="connections" type="number" min="0"  disabled class="w-full p-2 border border-gray-400 rounded-md mb-2">
+
+                <button id="buttontiencap" class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-800">tính tiền</button>
+
+                <p class="mt-4 bg-green-100 p-3" id="resulttiencap"></p>
+            </div>
+        </div>
+
+
+
+
+      
+    <script src="js/dom.js"></script>
+</body>
+
+</html>
